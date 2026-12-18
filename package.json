@@ -51,7 +51,7 @@
     "sass": "^1.98.0",
     "stylelint": "^16.26.1",
     "typescript": "^5.9.3",
-    "vite-plugin-eslint2": "^5.0.5"
+    "vite-plugin-eslint2": "^6.0.0"
   },
   "devDependencies": {
     "@dword-design/defaults": "^1.1.2",
